@@ -15,12 +15,11 @@ expanding my knowledge through hands-on learning and practical projects.
 
 -   🎓 Pursuing **B.E. Computer Science and Engineering**
 -   🔐 Passionate about **Cybersecurity and Ethical Hacking**
--   🌐 Interested in Network Security and Digital Forensics
+-   🌐 Interested in Network Security and Cyber Forensics
 -   📚 Currently learning Cybersecurity, Cloud Computing, and
     Programming
 -   🏅 Completed CCNA training
--   💡 Interested in building real-world technology projects
--   🇩🇪 Aspiring Master's student in Cybersecurity in Germany
+  
 -   🎯 Always curious to learn, explore, and improve!
 
 ------------------------------------------------------------------------
@@ -44,8 +43,7 @@ Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visua
 **Cybersecurity & Networking**
 
 ![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
 
 ------------------------------------------------------------------------
 
@@ -63,10 +61,10 @@ Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=darsha
 
 -   Cybersecurity Fundamentals
 -   Network Security & Ethical Hacking
--   Digital Forensics
+-   Cyber Forensics
 -   Machine Learning
 -   Cloud Security
--   German Language 🇩🇪
+-   German Language
 
 ------------------------------------------------------------------------
 
