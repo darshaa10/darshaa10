@@ -1,7 +1,6 @@
 # Hi there, I'm Darshaa Balaji! 👋
 
-### 👩‍💻 Computer Science Engineering Student \| Aspiring Cybersecurity Engineer
-
+### 👩‍💻 Computer Science Engineering Student 
 I'm a passionate Computer Science Engineering student interested in
 **Cybersecurity, Network Security, and Software Development**. I enjoy
 exploring new technologies, solving problems, and building projects that
