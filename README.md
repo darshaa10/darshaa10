@@ -56,6 +56,42 @@ Stats](https://github-readme-stats.vercel.app/api?username=darshaa10&show_icons=
 Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=darshaa10&layout=compact&theme=tokyonight&hide_border=true)
 
 ------------------------------------------------------------------------
+## Projects
+### 💎 Jewellery Billing Management System
+
+Developed a full-stack jewellery billing and management application designed to simplify jewellery sales, billing, and customer management.
+
+**Key Features:**
+- 🔴 Live gold rate integration using GoldAPI.
+- 💍 Category-wise jewellery browsing.
+- 👤 Customer details management.
+- 🧮 Automatic jewellery bill calculation.
+- 📊 GST, wastage, and making charge calculations.
+- 🧾 Invoice generation.
+- 🗄️ Bill storage and management using MySQL.
+- 📱 Responsive and modern dashboard UI.
+
+**Technologies Used:**
+
+`HTML` `CSS` `JavaScript` `Node.js` `Express.js` `MySQL` `REST APIs`
+
+**Key Learning:** Gained practical experience in frontend development, backend API development, database management, and third-party API integration.
+
+[🔗 View Project Details](https://www.linkedin.com/in/darshaa-b-8a4060319/details/projects/edit/forms/1840718504/)
+
+## 💼 Internship Experience
+
+### 🏢 Project Trainee | Titan Company Limited
+
+📍 Hosur, Tamil Nadu, India  
+📅 June 2026 | 1 Month  
+💼 Internship | On-site
+
+- Worked as a Project Trainee at Titan Company Limited.
+- Gained exposure to a professional corporate work environment.
+- Developed practical understanding of project workflows and industry practices.
+
+
 
 ## 🌱 Currently Learning
 
